@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Elizabeth Bouquet Portfolio</title>
+    <link rel="stylesheet" href="./style/mainstyle.css">
+    <link rel="stylesheet" href="./style/navigation.css">
+    <link rel="stylesheet" href="./style/casestudy.css">
+    <link rel="icon" href="/images/XXX" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Molle&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <svg xmlns="//www.w3.org/2000/svg" version="1.1" class="svg-filters" style="display:none;">
+        <defs>
+            <filter id="marker-shape">
+                <feTurbulence type="fractalNoise" baseFrequency="0 0.15" numOctaves="1" result="warp" />
+                <feDisplacementMap xChannelSelector="R" yChannelSelector="G" scale="30" in="SourceGraphic" in2="warp" />
+            </filter>
+        </defs>
+    </svg>
+
+    <meta name="theme-color" content="#032121">
+    <!--<meta name="description" content="">
+	<meta name="keywords"
+		content="">-->
+</head>
+
+<body class="dot">
+
+    <button class="action-button primary" id="scrollToTop" onclick="scrollToTop()">&#x261D; Back To
+        Top</button>
+
+    <nav id="casestudy-nav">
+        <a href="index.html" id="page-title-wrapper"><img src="images/logos/eb-logo3.svg" alt="eb-logo">
+            <h1 id="page-title">Elizabeth Bouquet</h1>
+        </a>
+        <ul id="casestudy-header">
+            <li><a class="close-casestudy" href="#" onclick="window.close();return false;"><i
+                        class="fa fa-close"></i><span>Close Case Study</span></a></li>
+        </ul>
+    </nav>
+    <main>
+        <h3>Case Study</h3>
+        <h2>&#127799; From Canvas to Hologram: Leading an Art Museum AI Installation [WIP]</h2>
+        <h5>TL;DR</h5>
+        <p>For the Rachel Ruysch: Nature into Art exhibition at Munich’s Alte Pinakothek, I led a four-person
+            development team from initial concept through a five-month live run to build an interactive floral
+            installation. Visitors extracted blossoms from historical paintings—converted into 3D assets via AI—arranged
+            custom still lifes on a touch display, watched their creations float live inside a Pepper’s Ghost glass
+            pyramid, and took home an AI-stylized selfie souvenir. The installation ran continuously for five months
+            with >99% uptime, strong visitor engagement, and positive feedback from guests and gallery staff.</p>
+
+        <div class="read-time-wrapper">
+            <i class="fa fa-clock-o" aria-hidden="true"></i>
+            <p class="read-time">Read Time: 5 min</p>
+        </div>
+
+        <img class="casestudy-header-img" src="images/case-studies/cyor/CYOR-small.png"
+            alt="casestudy header image showing a model of the church in munich">
+
+        <table class="casestudy-conditions">
+            <tr>
+                <td class="condition-key">Timeline: </td>
+                <td class="condition-value">5 months of continuous daily operation (Nov – Mar) with >99% uptime</td>
+            </tr>
+            <tr>
+                <td class="condition-key">Year: </td>
+                <td class="condition-value">2024 - 2025</td>
+            </tr>
+            <tr>
+                <td class="condition-key">Context: </td>
+                <td class="condition-value">Art Exhibition</td>
+            </tr>
+            <tr>
+                <td class="condition-key">Techstack: </td>
+                <td class="condition-value">Unity, 2D/3D Touch UI, Generative AI, Holographic Display</td>
+            </tr>
+            <tr>
+                <td class="condition-key">The Team: </td>
+                <td class="condition-value">4-person engineering & design
+                    team, academic research advisor</td>
+            </tr>
+            <tr>
+                <td class="condition-key">My Role: </td>
+                <td class="condition-value">Technical & UX Lead / Project Coordinator</td>
+            </tr>
+        </table>
+
+        <div class="casestudy-preamble">
+            <h4>The Problem</h4>
+            <p>Visitors often experience historical art purely as passive observers, creating an opportunity to
+                transform static floral paintings into a tactile, co-creative spatial experience without overwhelming
+                non-technical museum audiences or staff.</p>
+        </div>
+
+        <h4>Exhibition Context & The Process</h4>
+        <p class="process-description">For the Rachel Ruysch: Nature into Art exhibition, the Alte Pinakothek wanted to
+            dedicate a workshop space where visitors could actively and interactively engage with and process the
+            exhibited artwork—moving beyond passive observation. Bringing this vision to life required close
+            coordination across our four-person student development team, museum curators, interior architects, and
+            external display fabricators. To fulfill the museum’s goal of an interactive workshop space where visitors
+            could
+            actively process Rachel Ruysch’s art, I led the project across four stages: Ideate & Validate with curators,
+            Design & Build with parallel stakeholder and hardware coordination, Stage & Integrate via pre- and
+            post-installation testing, and Launch & Operate from vernissage usability refinements through five months of
+            daily public access.</p>
+        <!-- STEP 1: DISCOVERY -->
+
+        <div class="casestudy-progress-indicator">
+            <div class="progress-indicator-item active">
+                <div class="item-number">1</div>
+                <div class="item-name">Ideate & Validate</div>
+            </div>
+            <div class="progress-indicator-arrow">
+                <img src="images/Arrow 7.png" alt="flowchart arrow gray">
+            </div>
+            <div class="progress-indicator-item">
+                <div class="item-number">2</div>
+                <div class="item-name">Design & Build</div>
+            </div>
+            <div class="progress-indicator-arrow">
+                <img src="images/Arrow 7.png" alt="flowchart arrow gray">
+            </div>
+            <div class="progress-indicator-item">
+                <div class="item-number">3</div>
+                <div class="item-name">Stage & Integrate</div>
+            </div>
+            <div class="progress-indicator-arrow">
+                <img src="images/Arrow 7.png" alt="flowchart arrow gray">
+            </div>
+            <div class="progress-indicator-item">
+                <div class="item-number">4</div>
+                <div class="item-name">Launch & Operate</div>
+            </div>
+        </div>
+
+        <div class="progress"></div>
+
+        <div class="casestudy-section">
+            <h5 class="casestudy-section-title">
+                Ideate & Validate: From Concept to Curatorial Buy-In
+            </h5>
+            <div class="casestudy-section-image">
+                <p>Responding to the Alte Pinakothek’s goal of creating an interactive workshop space where visitors
+                    could actively process Rachel Ruysch’s art, we developed an initial concept and pitched it to the
+                    exhibition team in an early review. Once the museum approved the direction, we locked in the core
+                    experience scope and moved into concrete execution.</p>
+
+                <h6>Responding to the Museum’s Brief</h6>
+                <p>Translated the Pinakothek’s desire for hands-on artistic engagement into an accessible, co-creative
+                    digital experience tailored to Ruysch’s botanical still lifes.
+                </p>
+                <h6>Concept Creation</h6>
+                <p>Developed the four-stage visitor journey: extracting blossoms from Ruysch’s paintings into 3D,
+                    arranging bouquets on a touch display, viewing them live in a Pepper’s Ghost pyramid, joining the
+                    ambient gallery loop, and taking home an AI-stylized selfie souvenir.
+                </p>
+                <h6>Curatorial Review & Buy-In</h6>
+                <p>Presented the concept to the exhibition team, securing approval to move forward with full design and
+                    implementation inside the museum’s workshop space.
+                </p>
+                <h6>Initial Scope & Feasibility</h6>
+                <p>Defined the core technical building blocks (Unity, 2D/3D touch interaction, generative AI pipelines,
+                    and spatial display) and mentored the four-person team on translating the concept into an actionable
+                    roadmap.</p>
+                <img src="images/case-studies/" alt="">
+            </div>
+        </div>
+
+        <!-- STEP 2: DEFINE -->
+        <div class="casestudy-progress-indicator">
+            <div class="progress-indicator-item">
+                <div class="item-number">1</div>
+                <div class="item-name">Ideate & Validate</div>
+            </div>
+            <div class="progress-indicator-arrow">
+                <img src="images/Arrow 7.png" alt="flowchart arrow gray">
+            </div>
+            <div class="progress-indicator-item active">
+                <div class="item-number">2</div>
+                <div class="item-name">Design & Build</div>
+            </div>
+            <div class="progress-indicator-arrow">
+                <img src="images/Arrow 7.png" alt="flowchart arrow gray">
+            </div>
+            <div class="progress-indicator-item">
+                <div class="item-number">3</div>
+                <div class="item-name">Stage & Integrate</div>
+            </div>
+            <div class="progress-indicator-arrow">
+                <img src="images/Arrow 7.png" alt="flowchart arrow gray">
+            </div>
+            <div class="progress-indicator-item">
+                <div class="item-number">4</div>
+                <div class="item-name">Launch & Operate</div>
+            </div>
+        </div>
+
+        <div class="casestudy-section">
+            <h5 class="casestudy-section-title">
+                Design & Build (with Parallel Stakeholder Alignment)
+            </h5>
+            <div class="casestudy-section-image">
+                <p>With green light from the exhibition, the four-person team moved into concrete UX/UI design and
+                    software implementation while I managed cross-functional alignment in parallel. Keeping external
+                    dependencies synchronized alongside active development ensured that physical space, custom hardware,
+                    and software evolved together.
+                </p>
+                <h6>Parallel Stakeholder & Vendor Alignment</h6>
+                <p>Coordinated continuously with Alte Pinakothek curators, interior architects (room integration and
+                    load-bearing substructure), and the glass pyramid supplier—navigating tight timelines and
+                    public-sector procurement constraints.</p>
+                <img src="images/case-studies/" alt="">
+                <h6>UX/UI Design & Unity Architecture</h6>
+                <p>Mentored the team on designing a zero-learning-curve 2D/3D touch interface and building the Unity
+                    backbone synchronizing touch inputs, AI pipelines (2D-to-3D blossoms and selfie style transfer), and
+                    the Pepper’s Ghost output.</p>
+                <img src="images/case-studies/" alt="">
+                <h6>Designing for Different User Groups</h6>
+                <p>We specifically distinguished between two core audiences: professionals (power users) and regular
+                    customers. While customers needed an airy, guided, and low-friction experience, professionals
+                    required denser UIs to process large amounts of data at a glance and optional keyboard shortcuts.
+                </p>
+                <h6>Reduced-Scale Functional Prototyping</h6>
+                <p>Validated core interaction principles and technical functionality in a stripped-down test setup
+                    before the full-scale custom glass pyramid arrived.</p>
+                <img src="images/case-studies/" alt="">
+            </div>
+        </div>
+        </div>
+        <!-- STEP 3: IDEATE -->
+        <div class="casestudy-progress-indicator">
+            <div class="progress-indicator-item">
+                <div class="item-number">1</div>
+                <div class="item-name">Ideate & Validate</div>
+            </div>
+            <div class="progress-indicator-arrow">
+                <img src="images/Arrow 7.png" alt="flowchart arrow gray">
+            </div>
+            <div class="progress-indicator-item">
+                <div class="item-number">2</div>
+                <div class="item-name">Design & Build</div>
+            </div>
+            <div class="progress-indicator-arrow">
+                <img src="images/Arrow 7.png" alt="flowchart arrow gray">
+            </div>
+            <div class="progress-indicator-item active">
+                <div class="item-number">3</div>
+                <div class="item-name">Stage & Integrate</div>
+            </div>
+            <div class="progress-indicator-arrow">
+                <img src="images/Arrow 7.png" alt="flowchart arrow gray">
+            </div>
+            <div class="progress-indicator-item">
+                <div class="item-number">4</div>
+                <div class="item-name">Launch & Operate</div>
+            </div>
+        </div>
+
+        <div class="casestudy-section">
+            <h5 class="casestudy-section-title">
+                Stage & Integrate: Full Physical Setup & Pre-Launch Testing
+            </h5>
+            <div class="casestudy-section-image">
+                <p>Ahead of the exhibition opening, we transitioned from reduced-scale lab setups to full physical
+                    integration inside the museum’s workshop space. Rigorous testing both before and immediately after
+                    on-site assembly ensured hardware, substructure, and software worked seamlessly together.</p>
+                <h6>Pre-Installation Principle & Functional Testing</h6>
+                <p>Verified software stability, touch responsiveness, and spatial projection logic in a simplified rig
+                    to catch core bugs early.</p>
+                <img src="images/case-studies/" alt="">
+                <h6>On-Site Assembly & Spatial Calibration</h6>
+                <p>Oversaw physical installation, substructure alignment, custom glass pyramid mounting, and
+                    lighting/viewing-angle calibration in the exhibition room.</p>
+                <img src="images/case-studies/" alt="">
+                <h6>Post-Installation System Testing</h6>
+                <p>Ran end-to-end validation on the fully assembled installation—hardening kiosk mode, automated resets,
+                    and fail-safe routines for continuous public operation.</p>
+            </div>
+        </div>
+        <!-- STEP 4: HAND-OFF -->
+
+        <div class="casestudy-progress-indicator">
+            <div class="progress-indicator-item">
+                <div class="item-number">1</div>
+                <div class="item-name">Ideate & Validate</div>
+            </div>
+            <div class="progress-indicator-arrow">
+                <img src="images/Arrow 7.png" alt="flowchart arrow gray">
+            </div>
+            <div class="progress-indicator-item">
+                <div class="item-number">2</div>
+                <div class="item-name">Design & Build</div>
+            </div>
+            <div class="progress-indicator-arrow">
+                <img src="images/Arrow 7.png" alt="flowchart arrow gray">
+            </div>
+            <div class="progress-indicator-item">
+                <div class="item-number">3</div>
+                <div class="item-name">Stage & Integrate</div>
+            </div>
+            <div class="progress-indicator-arrow">
+                <img src="images/Arrow 7.png" alt="flowchart arrow gray">
+            </div>
+            <div class="progress-indicator-item active">
+                <div class="item-number">4</div>
+                <div class="item-name">Launch & Operate</div>
+            </div>
+        </div>
+        <div class="casestudy-section">
+            <h5 class="casestudy-section-title">
+                Launch & Operate: Public Access, Continuous Monitoring, and Iterative Refinement
+            </h5>
+            <div class="casestudy-section-image">
+                <p>The exhibition vernissage served as our first live usability stress-test with real visitors, allowing
+                    us to catch and refine final edge-case UX issues before daily public opening. Paired with hands-on
+                    staff onboarding, the installation ran reliably across the entire five-month exhibition.
+                </p>
+                <h6>Vernissage Live Usability Testing</h6>
+                <p>Observed real guests interacting with the installation during the opening reception, identifying and
+                    smoothing out last-mile usability friction under genuine crowd conditions.</p>
+                <img src="images/case-studies/" alt="">
+                <h6>Staff Onboarding & Maintenance</h6>
+                <p>Trained museum staff with low technical affinity and provided clear operational guidance so daily
+                    startups and routine checks ran smoothly without on-site developers.</p>
+                <img src="images/case-studies/" alt="">
+                <h6>5-Month Live Run & Impact</h6>
+                <p>Operated from November through March with only 2–3 brief interruptions, welcoming [insert exact
+                    visitor count] visitors and earning enthusiastic feedback from both guests and gallery staff.</p>
+            </div>
+        </div>
+
+        <h4>Outcome</h4>
+        <p>5 Months of Reliable Live Operation: Ran continuously from November through March with only 2–3 brief,
+            rapidly resolved interruptions across the entire exhibition run.
+            <br>
+            High Visitor Engagement: Welcomed [insert exact visitor number] exhibition visitors at the Alte Pinakothek,
+            driving strong dwell times and enthusiastic feedback from both museum guests and gallery staff—with the
+            ambient Gallery Mode and AI selfie souvenir emerging as standout crowd favorites.
+        </p>
+
+        <h4>My Take-Aways</h4>
+        <ul class="casestudy-takeaways">
+            <li>Lead through clarity, not micromanagement: Mentoring four developers toward a hard deadline reinforced
+                that framing architectural decisions and UX guardrails, rather than micromanaging code, enables fast,
+                autonomous execution.</li>
+            <li>Design beyond the end user: In a public museum with low technical affinity, true UX includes the
+                staff and requires automated kiosk fail-safes and clear onboarding alongside an intuitive visitor
+                interface.</li>
+            <li>Translate across stakeholder "languages": Coordinating curators, interior architects, and hardware
+                vendors taught me to align diverse needs and timelines by translating creative goals into concrete
+                spatial and technical specs.</li>
+        </ul>
+
+    </main>
+
+    <div id="footer">
+        <p id="copyright">© 2026 - Elizabeth Bouquet</p>
+    </div>
+</body>
+<script src="./script/main.js"></script>
+<script src="./script/casestudy.js"></script>
+
+</html>
