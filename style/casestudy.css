@@ -221,6 +221,31 @@ h5 {
     font-weight: 400;
 }
 
+.casestudy-testimonial {
+    border-left: 4px solid var(--highlight-color3-light);
+    border-right: 4px solid var(--highlight-color3-light);
+    padding: 16px;
+    margin: 16px 0;
+    background-color: var(--highlight-color3-light);
+    border-radius: 8px;
+}
+
+.casestudy-testimonal:nth-child(2) {
+    background-color: var(--hightlight-color2);
+}
+
+.casestudy-testimonial p {
+    font-size: 1.5rem;
+    font-family: math;
+    color: var(--font-color-light);
+}
+
+.casestudy-testimonial footer {
+    text-align: right;
+    font-size: 0.75rem;
+    color: var(--font-color-light);
+}
+
 .casestudy-section {
     margin: 0 0 0px 0;
 }
