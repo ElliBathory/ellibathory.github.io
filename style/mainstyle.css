@@ -8,11 +8,17 @@
     --highlight-color1: #D7EBBA;
     --highlight-color2: #EBD494;
     --highlight-color3: #C78FDA;
+    --highlight-color1-hover: #b8ce98;
+    --highlight-color2-hover: #d4bd7b;
+    --highlight-color3-hover: #ad71c2;
+    --highlight-color1-hover2: #e8face;
+    --highlight-color2-hover2: #fae4a7;
+    --highlight-color3-hover2: #e0adf1;
 }
 
 
 * {
-	/*padding: 0;
+    /*padding: 0;
 	margin: 0;
 	box-sizing: inherit;*/
     font-family: "Roboto", sans-serif;
@@ -25,10 +31,10 @@ body {
 }
 
 .dot {
-  position: absolute;
-  inset: 0;
-  background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
-  background-size: 16px 16px;
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+    background-size: 16px 16px;
 }
 
 h2 {
@@ -46,31 +52,31 @@ main {
     justify-content: center;
 }
 
-@media screen and (max-width: 780px) {   
+@media screen and (max-width: 780px) {
     body {
         padding: 16px;
     }
 
-        main {
+    main {
         margin-top: 16px;
     }
 
     .backhome-link-wrapper {
         display: flex;
     }
-    
+
 }
 
-@media screen and (min-width: 1024px) {   
+@media screen and (min-width: 1024px) {
 
     .backhome-wrapper {
         display: none;
     }
-    
+
 }
 
 #footer {
-    padding: 52px 0 0 0;
+    padding: 52px 0;
 }
 
 #footer #copyright {
@@ -83,18 +89,40 @@ main {
     font-weight: bold;
     border: none;
     outline: none;
+    text-decoration: none;
     cursor: pointer;
-    padding: 8px 16px;
-    border-radius: 16px;
+    padding: 16px;
+    border-radius: 8px;
     font-size: 18px;
+    min-width: 144px;
+    display: flex;
+    justify-content: center;
+
+    transition:
+        all .25s ease,
 }
 
 .action-button.primary:hover {
-  background-color: var(--font-color-link-hover-dark);
+    background-color: var(--highlight-color3-hover);
 }
 
 .action-button.secondary:hover {
-  background-color: var(--font-color-link-hover);
+    background-color: var(--font-color-link-hover);
+}
+
+.action-button.cta1:hover {
+    background-color: var(--highlight-color3-hover);
+    border: 2px solid var(--highlight-color3-hover);
+}
+
+.action-button.cta2:hover {
+    background-color: var(--highlight-color1-hover);
+    border: 2px solid var(--highlight-color1-hover);
+}
+
+.action-button.cta3:hover {
+    background-color: var(--highlight-color2-hover);
+    border: 2px solid var(--highlight-color2-hover);
 }
 
 .action-button p {
@@ -104,6 +132,26 @@ main {
 .action-button.primary {
     background-color: var(--highlight-color3);
     border: 2px solid var(--highlight-color3);
+}
+
+.action-button.cta1 span {
+    color: white;
+}
+
+
+.action-button.cta1 {
+    background-color: var(--highlight-color3);
+    border: 2px solid var(--highlight-color3);
+}
+
+.action-button.cta2 {
+    background-color: var(--highlight-color1);
+    border: 2px solid var(--highlight-color1);
+}
+
+.action-button.cta3 {
+    background-color: var(--highlight-color2);
+    border: 2px solid var(--highlight-color2);
 }
 
 .action-button.secondary {
@@ -120,6 +168,7 @@ main {
     z-index: 99;
     opacity: 0.9;
     box-shadow: 4px 4px 8px 0px rgba(170, 150, 181, 0.60);
+    background: white;
 }
 
 .backhome-wrapper {
