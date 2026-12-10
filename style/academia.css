@@ -6,6 +6,13 @@
     --background-color-light: #F0E9E3;
     --highlight-color1: #D7EBBA;
     --highlight-color2: #EBD494;
+    --highlight-color3: #C78FDA;
+    --highlight-color1-hover: #b8ce98;
+    --highlight-color2-hover: #d4bd7b;
+    --highlight-color3-hover: #ad71c2;
+    --highlight-color1-hover2: #e8face;
+    --highlight-color2-hover2: #fae4a7;
+    --highlight-color3-hover2: #e0adf1;
 }
 
 
@@ -108,11 +115,11 @@ h4:after {
     text-decoration: none;
     font-size: 1rem;
     font-weight: bolder;
-    color: var(--font-color-base2);
+    color: var(--highlight-color3);
 }
 
 .academic-work-link a:hover {
-    color: var(--font-color-link-hover);
+    color: var(--highlight-color3-hover);
     cursor: pointer;
 }
 
