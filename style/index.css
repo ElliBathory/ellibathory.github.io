@@ -257,6 +257,11 @@ h2 {
         margin: 8px;
     }
 
+    .cta-text-wrapper {
+        flex-direction: column;
+        gap: 8px;
+    }
+
 
     .polaroid-wrapper {
         flex-direction: column;
